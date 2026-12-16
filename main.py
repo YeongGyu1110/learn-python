@@ -1,22 +1,14 @@
-q = 123
-w = -123
-e = 0
+q = "Life is to short, You need Python"
 
-print(q,w,e)
+print(q[:])
 
-r = 1.2
-t = -3.45
+print(q[:4])
+print(q[5:8])
+print(q[8:-7])
+# print(q[-6:])
+print(q[-6], q[-5], q[-4], q[-3], q[-2], q[-1])
 
-print(r,t)
+w = "Pithon"
+e = w[0] + "y" + w[2:]
 
-y = 4.23e10
-u = 4.24e-10
-
-print(y,u)
-
-i = 0o177
-
-o = 0x8ff
-p = 0xABC
-
-print(i,o,p)
+print(e)
