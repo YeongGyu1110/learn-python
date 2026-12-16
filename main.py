@@ -1,14 +1,8 @@
-q = "Life is to short, You need Python"
+print("문자열: %s" % "String")
+print("문자: %c" % "Q")
+print("정수: %d" % 123)
+print("부동소수: %f" % 3.14)
 
-print(q[:])
-
-print(q[:4])
-print(q[5:8])
-print(q[8:-7])
-# print(q[-6:])
-print(q[-6], q[-5], q[-4], q[-3], q[-2], q[-1])
-
-w = "Pithon"
-e = w[0] + "y" + w[2:]
-
-print(e)
+print("8진수: %o" % 0x177)
+print("16진수: %x" % 0x8ff)
+print("퍼센트: %d%%" % 100)
