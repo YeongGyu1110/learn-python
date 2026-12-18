@@ -1,2 +1,10 @@
-print('"{0:-^10.2f}"'.format(3.141592))
-print(f'"{3.141592:-^10.2f}"')
+a = "Hello, World!"
+
+# 대문자 W 찾기
+print(a.find('W')) # 있음 (7)
+
+# 소문자 w 찾기
+print(a.find('w')) # 없음 (-1)
+
+# 없는 문자 찾기
+print(a.find('Q')) # 없음 (-1)
