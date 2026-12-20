@@ -1,3 +1,4 @@
-a = 'Life is too short'
-print(a.replace("Life", "Your leg"))
-print(a)
+print("Life is too short".split())
+print(type("Life is too short".split()))
+
+print("12:27".split(':'))
