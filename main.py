@@ -1,5 +1,3 @@
-print('        hi'.lstrip())
-print('    hi    '.strip())
-print('hi        '.rstrip())
-
-print(f"{'hi':>10}".lstrip())
+a = 'Life is too short'
+print(a.replace("Life", "Your leg"))
+print(a)
