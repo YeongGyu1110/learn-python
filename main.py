@@ -1,2 +1,5 @@
-print("hello, world!".upper()) # HELLO, WORLD!
-print("HELLO, WORLD!".lower()) # hello, world!
+print('        hi'.lstrip())
+print('    hi    '.strip())
+print('hi        '.rstrip())
+
+print(f"{'hi':>10}".lstrip())
