@@ -1,10 +1,10 @@
-arr = [0, 2, 2, 3]
-arr[1] = 1  # 인덱스 2의 값을 1로 수정하기
-print(arr)
+numArr = [2, 1, 0, 3, 4]
+numArr.sort() # 숫자 정렬
 
-arr.append(4) # 맨 끝에 요소 4 추가하기
-print(arr)
+strArr = ["Apple", "ChrysanthemumCoronarium", "Banana"] # 사과 쑥갓 바나나
+strArr.sort() # 문자열 정렬
 
-del arr[0] # 0번 인덱스 요소 삭제하기
-del arr[-1] # 뒤에서 첫 번째 요소 삭제하기
-print(arr)
+strArr2 = ["a", 'A', "ac", "aa", "ab"]
+strArr2.sort() # 문자열 정렬2
+
+print(numArr, strArr, strArr2, sep="\n")
