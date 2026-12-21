@@ -1,13 +1,11 @@
-arr = ["Life", "is", "too", "short"]
-print(arr)
-print(arr[0], arr[1])
-print(arr[0] + " " + arr[1])
-print(arr[-1])
-print(arr[-2])
+arr = [0, 1, 2, 3, 4]
+print(arr[0:2]) # 인덱스 0부터 1까지
+print(arr[2:5]) # 인덱스 2부터 4까지 
 
-print("="*10)
+print(arr[:3]) # 인덱스 처음부터 2까지
+print(arr[2:]) # 인덱스 2부터 끝까지
 
-arr2 = ["Life", "is", "too", "short", ["You", "Need", "Python"]]
-print(arr2[4])
-print(arr2[4][0])
-print(arr2[-1][-1])
+
+arr2 = [0,1, [0, 1, 2], 3]
+print(arr2[2][1:]) # 인덱스 2의 배열 1부터 끝까지
+print(arr2[-2][-2:]) # 동일한 결과. 접근을 거꾸로 하기
