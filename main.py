@@ -1,10 +1,8 @@
-numArr = [2, 1, 0, 3, 4]
-numArr.sort() # 숫자 정렬
+arr = [4, 3, 2, 1, 0]
+arr.reverse() # 기존 배열을 거꾸로 뒤집는다.
 
-strArr = ["Apple", "ChrysanthemumCoronarium", "Banana"] # 사과 쑥갓 바나나
-strArr.sort() # 문자열 정렬
+arr2 = ['b', 'c', 'a']
+arr2.reverse() # 배열 뒤집기
 
-strArr2 = ["a", 'A', "ac", "aa", "ab"]
-strArr2.sort() # 문자열 정렬2
-
-print(numArr, strArr, strArr2, sep="\n")
+print(arr)
+print(arr2)
