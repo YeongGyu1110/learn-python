@@ -1,13 +1,3 @@
-tuple1 = ()
-t2 = (1,)
-t3 = (1, 2, 3)
-t4 = 1, 2, 3
-t5 = ('a', 'b', ('ab', 'cd'))
-
-test = 1, # tuple
-test2 = 1 # int
-test3 = (1) # int
-
-print(type(test))
-print(type(test2))
-print(type(test3))
+t = (0,1,3,4)
+del t[3] # TypeError: 'tuple' object doesn't support item deletion
+t[2] = 2 # TypeError: 'tuple' object does not support item assignment
