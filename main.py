@@ -1,8 +1,6 @@
 dictionary = {
-    1: 1,
-    1: 2,
-    1: 3
+    [1,2]: "List" # TypeError: cannot use 'list' as a dict key (unhashable type: 'list')
 }
 
-# 동복되는 key를 사용하면 값이 무시된다.
-print(dictionary[1]) # 3
+print(dictionary)
+print(dictionary[[1,2]])
