@@ -1,13 +1,8 @@
 dictionary = {
-    "id": "yeonggyu1110"
+    1: 1,
+    1: 2,
+    1: 3
 }
 
-# 쌍 추가
-dictionary['bitrhYear'] = 2008
-
-print(dictionary)
-
-# 쌍 삭제
-del dictionary['id']
-
-print(dictionary)
+# 동복되는 key를 사용하면 값이 무시된다.
+print(dictionary[1]) # 3
